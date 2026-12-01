@@ -11,3 +11,4 @@
 - **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Risk is high enough as it stops the front line from using it
 - **Is the moment of misery a systemic problem or just an edge case?:** It is systemic problem
 - **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Remove the Obstacle
+
